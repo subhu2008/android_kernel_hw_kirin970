@@ -12,7 +12,7 @@
 SUBSYS(cpuset)
 #endif
 
-#if IS_ENABLED(CONFIG_HW_CGROUP_PIDS)
+#if IS_ENABLED(CONFIG_CGROUP_PIDS)
 SUBSYS(pids)
 #endif
 
@@ -58,10 +58,6 @@ SUBSYS(net_prio)
 
 #if IS_ENABLED(CONFIG_CGROUP_HUGETLB)
 SUBSYS(hugetlb)
-#endif
-
-#if IS_ENABLED(CONFIG_CGROUP_PIDS)
-SUBSYS(pids)
 #endif
 
 /*

@@ -1003,7 +1003,6 @@ config CGROUP_FREEZER
 	help
 	  Provides a way to freeze and unfreeze all tasks in a
 	  cgroup.
-source "kernel/cgroup_huawei/Kconfig"
 
 config CGROUP_PIDS
 	bool "PIDs cgroup subsystem"

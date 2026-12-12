@@ -134,7 +134,7 @@ struct perf_event_context;
 struct blk_plug;
 struct filename;
 struct nameidata;
-#ifdef CONFIG_HW_CGROUP_PIDS
+#ifdef CONFIG_CGROUP_PIDS
 struct group_pids;
 #endif
 
@@ -2199,7 +2199,7 @@ struct task_struct {
 	/* cg_list protected by css_set_lock and tsk->alloc_lock */
 	struct list_head cg_list;
 #endif
-#ifdef CONFIG_HW_CGROUP_PIDS
+#ifdef CONFIG_CGROUP_PIDS
         struct list_head group_pids_list;
         struct group_pids *group_pids;
 #endif
