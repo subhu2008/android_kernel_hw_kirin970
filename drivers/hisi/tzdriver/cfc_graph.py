@@ -90,7 +90,12 @@ class DFAState(object):
 		self.transMap = {} # event -> dfaState
 
 	def __eq__(self, other):
-		return self.idx == other.idx or self.NFAStates == other.NFAStates
+		if not isinstance(other, DFAState):
+			return NotImplemented
+		return self.NFAStates == other.NFAStates
+
+	def __hash__(self):
+		return hash(frozenset(self.NFAStates))
 
 	# add a NFAState into NFAStateSet, also merge the flags
 	# TODO: need a conflict detection method
